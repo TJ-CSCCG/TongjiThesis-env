@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.4](https://github.com/TJ-CSCCG/TongjiThesis-env/compare/v2.0.3...v2.0.4) (2026-12-01)
+
+
+### 文档与维护 | Docs & Maintenance
+
+* every release bumps only the patch version ([#22](https://github.com/TJ-CSCCG/TongjiThesis-env/issues/22)) ([3e4694d](https://github.com/TJ-CSCCG/TongjiThesis-env/commit/3e4694d0dbce4b11eb8befcf080c69840de6bdb1))
+* keep the release-please config and manifest in .github ([#24](https://github.com/TJ-CSCCG/TongjiThesis-env/issues/24)) ([2b82846](https://github.com/TJ-CSCCG/TongjiThesis-env/commit/2b828462f195de0fd3c45dbe33e58bc05456b2d7))
+
 ## [2.0.3](https://github.com/TJ-CSCCG/TongjiThesis-env/compare/v2.0.2...v2.0.3) (2026-11-28)
 
 
