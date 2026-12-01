@@ -4,6 +4,7 @@
   "packages": {
     ".": {
       "release-type": "simple",
+      "versioning": "always-bump-patch",
       "changelog-sections": [
         { "type": "feat", "section": "新增 | New Features" },
         { "type": "fix", "section": "修正 | Fixes" },
